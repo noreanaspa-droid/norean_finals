@@ -6,6 +6,7 @@ const products = {
 };
 
 const bag = new Map();
+document.documentElement.classList.add('js-enabled');
 const bagCount = document.querySelector('#bag-count');
 const bagItems = document.querySelector('#bag-items');
 const bagEmpty = document.querySelector('#bag-empty');
