@@ -116,3 +116,4 @@ document.querySelector('#checkout').addEventListener('click', () => {
 });
 
 renderBag();
+document.documentElement.dataset.cartReady = 'true';
